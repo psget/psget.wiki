@@ -18,4 +18,7 @@ If your module is more then one script or have resources like images or even DLL
 
 ### Where to get link?
 If you have single PSM1 file and you host it on GitHub, just give a raw link, something like https://raw.github.com/chaliy/psurl/master/PsUrl/PsUrl.psm1 .
-If you want to distribute as ZIP and you host your code on GitHub, you can find 
+If you want to distribute as ZIP and you host your code on GitHub, you can find ZIP button on your repository home page and copy link, something like http://github.com/chaliy/psget/zipball/master , this will be link to your ZIP file. Also you can find links to ZIP files for your tags.
+
+### How to execute arbitrary code after install?
+Add install.ps1 file to your package. PsGet will run it automatically.
