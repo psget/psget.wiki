@@ -7,7 +7,7 @@
 `install-module mynewmodule -DirectoryUrl "file://${pwd}/Directory.xml"`.  
 This assumes your current directory is your git checkout directory; otherwise replace `${pwd}` with the appropriate path.
 6. Commit and send me pull request.
-7. In short time it will be avaialble in main repo.
+7. In short time it will be available in main repo.
 
 ## Super Lazy
 1. Create ticket in [Issues section](https://github.com/chaliy/psget/issues), put some information how to find your module
