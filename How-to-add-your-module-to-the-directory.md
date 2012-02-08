@@ -1,5 +1,5 @@
 ## Ideal
-1. Get link to you module (PSM1 or ZIP file)
+1. Get link to your module (PSM1 or ZIP file)
 2. Fork https://github.com/chaliy/psget/
 3. Find Directory.xml, this is atom feed with all modules
 4. Add or update your module (take any other module as example)
