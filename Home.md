@@ -1,1 +1,4 @@
 Welcome to the psget wiki!
+
+* [How to add your module to the directory](How to add your module to the directory)
+* [How PsGet decides where to install modules](How PsGet decides where to install modules)
