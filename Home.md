@@ -1,5 +1,5 @@
 Welcome to the psget wiki!
 
-* [How to add your module to the directory](How-PsGet-decides-where-to-install-modules)
+* [How to add your module to the directory](How-to-add-your-module-to-the-directory)
 * [How PsGet decides where to install modules](How-PsGet-decides-where-to-install-modules)
 * [How to ensure the correct module is installed](wiki/How-to-ensure-the-correct-module-is-installed)
