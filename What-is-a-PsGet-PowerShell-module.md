@@ -2,7 +2,7 @@ This page attempts to describe the sources of PowerShell modules that PsGet supp
 
 A module is:
 
-a) A <ModuleName>.psm1 file  
-b) A zip file containing files including at least one of a <ModuleName>.psd1 file, or (a), or <ModuleName>.dll file  
+a) A `<ModuleName>.psm1` file  
+b) A zip file containing files including at least one of a `<ModuleName>.psd1` file, or (a), or `<ModuleName>.dll` file  
 c) A url that resolves to (a) or (b)  
-d) a <ModuleName> that is published in the PsGet directory with (c)  
+d) a `<ModuleName>` that is published in the PsGet directory with (c)  
