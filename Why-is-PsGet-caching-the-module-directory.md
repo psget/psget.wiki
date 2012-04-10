@@ -1,0 +1,1 @@
+When PsGet downloads the module directory xml file to find the details (such as the download url) for the module you have requested, it checks if the server hosting the directory responded with an ETag header.
