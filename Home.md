@@ -4,3 +4,4 @@ Welcome to the psget wiki!
 * [How PsGet decides where to install modules](wiki/How-PsGet-decides-where-to-install-modules)
 * [How to ensure the correct module is installed](wiki/How-to-ensure-the-correct-module-is-installed)
 * [What is a PsGet PowerShell module?](wiki/What-is-a-PsGet-PowerShell-module)
+* [Why is PsGet caching the module directory?](wiki/Why-is-PsGet-caching-the-module-directory)
