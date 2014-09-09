@@ -1,18 +1,18 @@
 ## Ideal
-1. Get a link to your module (PSM1 or ZIP file)
+1. Get a link to your module (PSM1 or ZIP file). See below for details.
 2. Fork https://github.com/psget/psget/
-3. Find Directory.xml, this is atom feed with all modules
-4. Add or update your module (take any other module as example)
-5. Test your added module using your local Directory.xml as the module source: 
+3. Find the `Directory.xml` file. This is the atom feed with all modules.
+4. Add or update your module (take any other module as an example).
+5. Test your module using the local `Directory.xml` as the module source: 
 `install-module mynewmodule -DirectoryUrl "file://${pwd}/Directory.xml"`.  
 This assumes your current directory is your git checkout directory; otherwise replace `${pwd}` with the appropriate path.
-6. Decide if some code needs to be executed to complete the installation or check if you have an `Install.ps1` which should not be executed for PsGet-installations. If one of the two is valid for your module, please read `How to execute arbitrary code after install?` below.
+6. Decide if any code needs to be executed to complete the installation. Also check to see if you have an `Install.ps1` file which should **not** be executed for PsGet-installations. If one of the two is valid for your module, please read `How to execute arbitrary code after install?` below.
 7. Commit and send me pull request.
-8. In a short time it will be available in main repo.
+8. It will be available in main repo shortly.
 
 ## Super Lazy
-1. Create a ticket in [Issues section](https://github.com/psget/psget/issues), put some information how to find your module
-2. In time it will be available in the main repo
+1. Create a ticket in [Issues section](https://github.com/psget/psget/issues), put some information how to find your module.
+2. It will be available in the main repo eventually.
 
 ## FAQ
 
